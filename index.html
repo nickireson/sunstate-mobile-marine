@@ -34,7 +34,7 @@
       "@id": "#business",
       "name": "Sunstate Mobile Marine Repair Inc.",
       "alternateName": "Sunstate Mobile Marine Repair",
-      "description": "Mobile marine repair service based in Fort Myers, Florida, serving Fort Myers, Cape Coral, Sanibel, and Captiva. Electrical repairs, Power-Pole and jack plate installs, annual service, trolling motor installs and repair, and boat caretaker service for out-of-town owners, performed at the customer's dock, lift, marina, or driveway.",
+      "description": "Mobile marine repair service based in Fort Myers, Florida, serving Fort Myers, Cape Coral, Sanibel, and Captiva. Electrical repairs, Power-Pole and jack plate installs, annual service, trolling motor installs and repair, marine audio installs and troubleshooting, and boat caretaker service for out-of-town owners, performed at the customer's dock, lift, marina, or driveway — or at the Sunstate shop for larger jobs.",
       "slogan": "Your boat. Your dock. Fixed right there.",
       "logo": "https://sunstatemobilemarine.com/assets/logo.png",
       "image": "https://sunstatemobilemarine.com/assets/offshore.jpg",
@@ -57,7 +57,7 @@
         { "@type": "City", "name": "Sanibel", "containedInPlace": { "@type": "State", "name": "Florida" } },
         { "@type": "City", "name": "Captiva", "containedInPlace": { "@type": "State", "name": "Florida" } }
       ],
-      "knowsAbout": ["marine electrical repair", "Power-Pole installation", "jack plate installation", "annual boat service", "trolling motor installation", "boat caretaker service"],
+      "knowsAbout": ["marine electrical repair", "Power-Pole installation", "jack plate installation", "annual boat service", "trolling motor installation", "marine audio installation", "mobile marine service", "boat caretaker service"],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Mobile marine repair services",
@@ -66,7 +66,9 @@
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Power-Pole and Jack Plate Installs", "serviceType": "Marine accessory installation", "areaServed": ["Fort Myers", "Cape Coral", "Sanibel", "Captiva"] } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Annual Boat Service", "serviceType": "Boat maintenance", "areaServed": ["Fort Myers", "Cape Coral", "Sanibel", "Captiva"] } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Trolling Motor Installs and Repair", "serviceType": "Trolling motor installation and repair", "areaServed": ["Fort Myers", "Cape Coral", "Sanibel", "Captiva"] } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Boat Caretaker Service", "serviceType": "Boat caretaking for out-of-town owners", "areaServed": ["Fort Myers", "Cape Coral", "Sanibel", "Captiva"] } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Boat Caretaker Service", "serviceType": "Boat caretaking for out-of-town owners", "areaServed": ["Fort Myers", "Cape Coral", "Sanibel", "Captiva"] } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Marine Audio Installs", "serviceType": "Marine audio installation and troubleshooting", "areaServed": ["Fort Myers", "Cape Coral", "Sanibel", "Captiva"] } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mobile Marine Service", "serviceType": "Mobile boat repair at your dock or at the shop", "areaServed": ["Fort Myers", "Cape Coral", "Sanibel", "Captiva"] } }
         ]
       },
       "contactPoint": {
@@ -375,6 +377,18 @@ footer ul{list-style:none;margin:10px 0 0;padding:0}
           <p>Second home in Fort Myers, Cape Coral, Sanibel, or Captiva? We check on your boat while you're away — batteries, bilge, lift, lines, and systems — so it's ready to run the day you get back, not a project.</p>
           <span class="more">Boat caretaker service →</span></div>
         </a>
+        <a class="card" href="/marine-audio/">
+          <img src="/assets/electrical.jpg" alt="Clean marine wiring, fuse blocks, and batteries inside a boat console" width="1600" height="1067" loading="lazy">
+          <div class="body"><h3>Marine Audio</h3>
+          <p>Speakers, amps, head units, subs, and wiring — installed and troubleshot at your dock, including speakers set flush instead of sticking out.</p>
+          <span class="more">Marine audio →</span></div>
+        </a>
+        <a class="card feature" href="/mobile-service/">
+          <img src="/assets/service.jpg" alt="Technicians servicing a Yamaha V8 outboard on an offshore center console" width="900" height="675" loading="lazy">
+          <div class="body"><h3>Mobile Service</h3>
+          <p>Most work happens at your boat — dock, lift, slip, or driveway. For bigger jobs, Chris picks the boat up or you drop it off at the Sunstate shop in Fort Myers.</p>
+          <span class="more">How mobile service works →</span></div>
+        </a>
       </div>
     </div>
   </section>
@@ -438,7 +452,7 @@ footer ul{list-style:none;margin:10px 0 0;padding:0}
         <ul class="checks">
           <li>Based in Fort Myers, serving Fort Myers, Cape Coral, Sanibel &amp; Captiva</li>
           <li>Flats skiffs, bay boats &amp; offshore center consoles</li>
-          <li>Electrical, accessories, service &amp; trolling motors</li>
+          <li>Electrical, accessories, service, trolling motors &amp; marine audio</li>
           <li>Caretaker service for seasonal and out-of-town owners</li>
         </ul>
         <a class="btn btn-teal" href="tel:+12396346356">☎ Talk to Chris — (239) 634-6356</a>
@@ -521,7 +535,7 @@ footer ul{list-style:none;margin:10px 0 0;padding:0}
           <div><label for="r-service">What do you need?</label>
             <select id="r-service">
               <option>Electrical repair</option><option>Power-Pole / jack plate install</option>
-              <option>Annual service</option><option>Trolling motor</option>
+              <option>Annual service</option><option>Trolling motor</option><option>Marine audio install</option><option>Mobile service / shop job</option>
               <option>Boat caretaker (out-of-town owner)</option><option>Something else</option>
             </select></div>
           <div><label for="r-where">Where's the boat?</label><input id="r-where" placeholder="e.g. Lift behind house, Sanibel"></div>
@@ -537,7 +551,7 @@ footer ul{list-style:none;margin:10px 0 0;padding:0}
 <footer>
   <div class="wrap cols2">
     <div><span style="display:inline-block;background:#fff;border-radius:10px;padding:10px 14px;margin-bottom:14px"><img src="/assets/logo.png" alt="Sunstate Mobile Marine Repair" style="height:52px;width:auto" loading="lazy" width="1400" height="417"></span>
-      <p>Mobile boat repair in Fort Myers, Cape Coral, Sanibel, and Captiva, Florida — electrical, accessory installs, annual service, trolling motors, and boat caretaking for out-of-town owners. We come to your dock.</p>
+      <p>Mobile boat repair in Fort Myers, Cape Coral, Sanibel, and Captiva, Florida — electrical, accessory installs, annual service, trolling motors, marine audio, mobile service, and boat caretaking for out-of-town owners. We come to your dock.</p>
       <p><a href="tel:+12396346356"><b style="font-family:Barlow;font-size:17px">☎ (239) 634-6356</b></a><br>
       <a href="mailto:chris@sunstatemobilemarine.com">✉ chris@sunstatemobilemarine.com</a></p>
       <address style="font-style:normal">12151 Blasingim Rd<br>Fort Myers, FL 33966</address></div>
@@ -546,7 +560,9 @@ footer ul{list-style:none;margin:10px 0 0;padding:0}
       <li><a href="/accessories/">Power-Poles &amp; Jack Plates</a></li>
       <li><a href="/annual-service/">Annual Service</a></li>
       <li><a href="/trolling-motors/">Trolling Motors</a></li>
-      <li><a href="/boat-caretaker/">Boat Caretaker</a></li></ul></div>
+      <li><a href="/boat-caretaker/">Boat Caretaker</a></li>
+      <li><a href="/marine-audio/">Marine Audio</a></li>
+      <li><a href="/mobile-service/">Mobile Service</a></li></ul></div>
     <div><b>SERVICE AREAS</b><ul>
       <li><a href="/fort-myers/">Fort Myers, FL</a></li>
       <li><a href="/cape-coral/">Cape Coral, FL</a></li>
